@@ -1,0 +1,36 @@
+{
+  "name": "dsh-qq-channel",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "QQ ⇄ DeepSeek Harness bridge as a DSH plugin: send/receive over QQ, source-aware question policy, foreground and window guards for desktop automation",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./scripts/*": "./scripts/*",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "scripts/*.ps1",
+    "scripts/qq-channel.config.example.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "qq",
+    "onebot",
+    "napcat",
+    "desktop-automation"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "license": "MIT"
+}

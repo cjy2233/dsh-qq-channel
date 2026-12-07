@@ -1,0 +1,8 @@
+{
+  "botUin": "1684462808",
+  "masterUin": "2707205622",
+  "napcatConfig": "C:\\path\\to\\napcat\\config\\onebot11_<bot-uin>.json",
+  "onebotBase": "http://127.0.0.1:3000",
+  "mailTo": ["you@example.com"],
+  "dshProcess": "DeepSeek Harness"
+}
